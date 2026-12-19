@@ -1,6 +1,6 @@
 # third-party-deepresearch — EchoGlove 研究资料集
 
-跨会话共享的研究资料（非产品仓；产品代码在 `../EgoGlove` 与 `../EchoGlove-SLR-MOCAP-Beta`）。
+本仓保存历史研究、论文笔记与外部项目索引。现行实现见 [EgoGlove](https://github.com/PaxonHuang/EgoGlove)，当前研发进展见 [EgoMotion Data-First 状态](https://github.com/PaxonHuang/EgoMotion/blob/research/data-first-architecture-20261124/docs/STATUS.md)。引用资料时标明来源、日期与研究假设。
 
 ## 结构
 
@@ -27,9 +27,6 @@
 - `wuji-sdk-main.zip`
 - `LucidOpenGlove/`
 
-如需将某份源码纳入版本管理，取消 `.gitignore` 对应行并提交（注意体积）。
+需要复现时记录上游 URL、版本和获取条件，源码从上游获取。
 
-## 维护纪律
-
-- 提交身份 `PaxonHuang <quenchkidney@outlook.com>`；`type(scope): description`。
-- 本仓为资料集，不承载产品代码；产品工作见两个产品仓。
+更改资料索引、引用或归档位置前，先读 [AGENTS.md](AGENTS.md)。
